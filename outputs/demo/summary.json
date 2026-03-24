@@ -1,0 +1,19 @@
+{
+  "rate_summary": {
+    "shape": [
+      6,
+      512
+    ],
+    "global_mean_hz": 7.781534194946289,
+    "global_std_hz": 5.845702648162842,
+    "global_max_hz": 16.539100646972656,
+    "active_fraction": 1.0
+  },
+  "spike_summary": {
+    "n_channels": 512,
+    "total_spikes": 2436,
+    "mean_spikes_per_channel": 4.7578125,
+    "max_spikes_per_channel": 21
+  },
+  "reconstruction_mse_frame0": 0.02520844340324402
+}
